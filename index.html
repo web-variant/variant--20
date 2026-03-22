@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+		/>
+	</head>
+	<body>
+		<!-- Хедер -->
+		<header class="header">
+			<div class="header__container">
+				<div class="header__logo">
+					<a class="header__logo-link" href="#">
+						<img src="images/MARS.png" alt="" />
+					</a>
+				</div>
+				<div class="header__phone">
+					<img src="images/phone.png" alt="" />
+					<a class="header__phone-link" href="tel:+79991234567"
+						>+7 (999) 123-45-67</a
+					>
+				</div>
+			</div>
+			<div class="header__actions">
+				<button class="header__button">Buy Now</button>
+				<div class="header__hamburger">☰</div>
+			</div>
+			<nav class="header__menu">
+				<ul class="header__menu-list">
+					<li class="header__menu-item">
+						<a href="#" class="header__menu-link">Contact</a>
+					</li>
+					<li class="header__menu-item">
+						<a href="#" class="header__menu-link">About</a>
+					</li>
+					<li class="header__menu-item">
+						<a href="#" class="header__menu-link">Features</a>
+					</li>
+					<li class="header__menu-item">
+						<a href="#" class="header__menu-link">Support</a>
+					</li>
+				</ul>
+			</nav>
+		</header>
+
+		<div class="overlay"></div>
+
+		<div class="swiper mySwiper">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<div class="slide-content">
+						<div class="slide-content__left">
+							<h1 class="slide-content__title">PHANTOM</h1>
+							<p class="slide-content__text">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
+								eget euismod dolor.
+							</p>
+							<div class="slide-content__scroll">Scroll down</div>
+						</div>
+						<div class="slide-content__right">
+							<div class="slide-content__mars">MARS</div>
+						</div>
+						<div class="slide-content__circle">
+							<img
+								src="images/dron.png"
+								alt="Квадрокоптер"
+								class="slide-content__drone"
+							/>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<div class="swiper-slide">
+						<div class="slide-content">
+							<div class="slide-content__left">
+								<h1 class="slide-content__title">PHANTOM</h1>
+								<p class="slide-content__text">
+									Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+									Quisque eget euismod dolor.
+								</p>
+								<div class="slide-content__scroll">Scroll down</div>
+							</div>
+							<div class="slide-content__right">
+								<div class="slide-content__mars">MASK</div>
+							</div>
+							<div class="slide-content__circle">
+								<img
+									src="images/dron2.png"
+									alt="Квадрокоптер"
+									class="slide-content__drone"
+								/>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<div class="swiper-slide">
+						<div class="slide-content">
+							<div class="slide-content__left">
+								<h1 class="slide-content__title">PHANTOM</h1>
+								<p class="slide-content__text">
+									Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+									Quisque eget euismod dolor.
+								</p>
+								<div class="slide-content__scroll">Scroll down</div>
+							</div>
+							<div class="slide-content__right">
+								<div class="slide-content__mars">STAR</div>
+							</div>
+							<div class="slide-content__circle">
+								<img
+									src="images/dron3.png"
+									alt="Квадрокоптер"
+									class="slide-content__drone"
+								/>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-pagination slide-content-pagination"></div>
+		</div>
+
+		<!-- Секция контента -->
+		<section class="content">
+			<div class="content__block content__block--first">
+				<div class="content__image">
+					<img src="images/copter-bg.png" alt="Картинка" />
+				</div>
+				<div class="content__text">
+					<h2 class="content__title">Tap to fly</h2>
+					<p class="content__description">Lorem ipsum dolor sit amet.</p>
+				</div>
+			</div>
+
+			<div class="content__block content__block--third">
+				<div class="content__full-image">
+					<img src="images/bg-fon-content.png" alt="Полноширинная картинка" />
+				</div>
+				<div class="content__highlight">
+					<p class="content__highlight-text">Fly higher than before</p>
+				</div>
+				<button class="content__view-more">VIEW MORE</button>
+			</div>
+		</section>
+
+		<section class="features">
+			<h2 class="features__title">Features</h2>
+			<div class="features__list">
+				<div class="features__item">
+					<img
+						src="images/icon1.png"
+						alt="Иконка 1"
+						class="features__icon"
+						width="91"
+						height="91"
+					/>
+					<h3 class="features__subtitle">New technology</h3>
+				</div>
+				<div class="features__item">
+					<img
+						src="images/icon2.png"
+						alt="Иконка 2"
+						class="features__icon"
+						width="62"
+						height="87"
+					/>
+					<h3 class="features__subtitle">Good signal</h3>
+				</div>
+				<div class="features__item">
+					<img
+						src="images/icon3.png"
+						alt="Иконка 3"
+						class="features__icon"
+						width="91"
+						height="91"
+					/>
+					<h3 class="features__subtitle">Easy to use</h3>
+				</div>
+				<div class="features__item">
+					<img
+						src="images/icon4.png"
+						alt="Иконка 4"
+						class="features__icon"
+						width="91"
+						height="91"
+					/>
+					<h3 class="features__subtitle">Visibility</h3>
+				</div>
+			</div>
+		</section>
+
+		<section class="split">
+			<div class="split__image">
+				<img src="images/split-image.png" alt="Фон" />
+			</div>
+			<div class="split__content">
+				<h2 class="split__title">
+					New <span class="split__highlight">generation</span> of vision<span
+						class="split__highlight"
+						>.</span
+					>
+				</h2>
+				<button class="split__button">VIEW MORE</button>
+				<img
+					src="images/copter-Icon.png"
+					alt="Маленький коптер"
+					class="split__small-image"
+				/>
+			</div>
+		</section>
+
+		<section class="split split--reverse">
+			<div class="split__content transparent">
+				<h2 class="split__title color-black">
+					New <span class="split__highlight">generation</span> of vision<span
+						class="split__highlight"
+						>.</span
+					>
+				</h2>
+				<button class="split__button color-black">Learn More</button>
+			</div>
+			<div class="split__image">
+				<img src="images/dron.png" alt="Картинка" />
+			</div>
+		</section>
+
+		<section class="journey">
+			<div class="journey__image">
+				<img src="images/fon-bg.png" alt="Яхты" />
+				<div class="journey__content">
+					<h2 class="journey__title">Start your journey.</h2>
+					<button class="journey__btn">VIEW MORE</button>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="footer__background">PHANTOM</div>
+			<div class="footer__content">
+				<div class="footer__logo">
+					<a class="footer__logo-link" href="">
+						<img src="images/MARS.png" alt="" />
+					</a>
+				</div>
+				<p class="footer__text">
+					2016 Copyright. All rights reserved by Symu.co
+				</p>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>
